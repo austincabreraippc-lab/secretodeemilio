@@ -3,8 +3,9 @@ function verificar() {
     let mensaje = document.getElementById("mensaje");
 
     if (clave === "hornet") {
-        mensaje.innerHTML = "Correcto. La siguiente pista esta en la carpeta System_Backup.";
+        mensaje.innerHTML = "Correcto. La siguiente pista esta en https://austincabreraippc-lab.github.io/finalone/";
     } else {
         mensaje.innerHTML = "Incorrecto... Hornet no estaría orgullosa.";
     }
+
 }
